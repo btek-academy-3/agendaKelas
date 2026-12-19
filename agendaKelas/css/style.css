@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding:24px;
+    text-align: center;
+}
+    table {
+        width: 45%;
+        border-collapse: collapse;
+        margin: 20px auto;
+    }
+    table th{
+        background-color: green;
+        color: white;
+    }
