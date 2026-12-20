@@ -9,8 +9,16 @@
 
 <body>
     <h1>Agenda Kelas</h1>
-
+    <div class="filter-container">
     <label for="filter-Kategori">Pilih kategori :</label>
+    
+    <search>
+        <form action="" method="get">
+            <input type="search" name="search" id="search" placeholder="Cari pelajaran">
+            <button id="search-button">Cari</button>
+        </form>
+     
+    </search>
     <select id="filter-Kategori">
         <option value="">pembelajaran</option>
         <option value="praktik">Praktik</option>
@@ -27,7 +35,7 @@
             <option value="jumat">Jumat</option>
         </select>
     </span>
-
+    </div>
     <table border="1" cellpadding="10" cellspacing="0">
         <ul id="agenda">
             <tr class="item" data-kategori="praktik">

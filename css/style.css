@@ -1,10 +1,19 @@
     body {
         font-family: Arial, sans-serif;
-        margin: 0px;
+        margin: auto;
         padding:24px;
         text-align: center;
         background-image: url('bg.jpg');
         background-size: cover;
+    }
+    .filter-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+        
     }
     h1 {
         text-shadow: 2px 2px 2px rgb(0, 0, 0);
