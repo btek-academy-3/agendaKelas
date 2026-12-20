@@ -1,6 +1,6 @@
 let search = document.getElementById("search");
-let hari = document.getElementById("selectHari");
-let pel = document.getElementById("selectPelajaran");
+let hari = document.getElementById("filter-hari");
+let pel = document.getElementById("filter-kategori");
 let agen = document.getElementById("agenda");
 let daftarMapel;
 let mapel;
