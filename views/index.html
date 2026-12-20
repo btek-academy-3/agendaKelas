@@ -4,6 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+</head>
+<body>
+    <input type="search" id="search" placeholder="Cari Berdasarkan Hari Dan Pelajaran">
+    
+    <select id="filter-hari">
+        <option value="semua">Semua Hari</option>
+        
+    </select>
+    
+    <select id="filter-kategori">
+        <option value="semua">Semua Pelajaran</option>
+    </select>
+    
+    
+    
+    <div class="table">
+        <table border="1">
+            <thead>
+                <tr>
+                    <td>Hari</td>
+                    <td>Pelajaran</td>
+                    <td>Jam Berlaku</td>
+                </tr>
+            </thead>
+            <tbody id="agenda"></tbody>
+        </table>
+    </div>
+
+    <script src="../javascript/data.js"></script>
+    <script src="../javascript/main.js"></script>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
