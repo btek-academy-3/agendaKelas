@@ -7,6 +7,17 @@ let mapel;
 let sudahAda;
 let daftarHari;
 let selectHari;
+let kataCari;
+let hariDipilih;
+let mapelDipilih;
+let jumlahCocok;
+let dataAgenda;
+let haridataAgenda;
+let pelajarandataAgenda;
+let jamdataAgenda;
+let hariCocok;
+let mapelCocok;
+let cariCocok;
 
 function pelajaranPilihan() {
     daftarMapel = [];
@@ -48,5 +59,45 @@ function hariPilihan (){
     }
 }
 
+function menampilkanData() {
+    kataCari = search.value.toLowerCase();
+    hariDipilih = hari.value.toLowerCase();
+    mapelDipilih = pel.value.toLowerCase();
+    jumlahCocok = 0;
+
+    agen.innerHTML = "";
+
+    for (let i = 0; i < data.length; i++) {
+        dataAgenda = data[i];
+        haridataAgenda = dataAgenda.hari.toLowerCase();
+        pelajarandataAgenda = dataAgenda.pelajaran.toLowerCase();
+        jamdataAgenda = dataAgenda.jam.toLowerCase();
+
+        hariCocok = (hariDipilih === "semua") || (haridataAgenda === hariDipilih);
+        mapelCocok = (mapelDipilih === "semua") || (pelajarandataAgenda === mapelDipilih);
+        cariCocok = (kataCari === "") || haridataAgenda.includes(kataCari) || pelajarandataAgenda.includes(kataCari);
+
+    if (hariCocok && mapelCocok && cariCocok) {
+        agen.innerHTML +=
+            "<tr>" +
+                "<td>" + dataAgenda.hari + "</td>" +
+                "<td>" + dataAgenda.pelajaran + "</td>" +
+                "<td>" + dataAgenda.jam + "</td>" +
+            "</tr>";
+        jumlahCocok++;
+    }
+}
+
+    if (jumlahCocok === 0) {
+        agen.innerHTML = '<tr><td colspan="3">Tidak ada jadwal yang cocok</td></tr>';
+    }
+}
+
+
 pelajaranPilihan();
 hariPilihan();
+menampilkanData();
+
+search.addEventListener("input", menampilkanData);
+hari.addEventListener("change", menampilkanData);
+pel.addEventListener("change", menampilkanData);
