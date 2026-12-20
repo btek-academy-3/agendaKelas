@@ -26,7 +26,21 @@
         width: 45%;
         border-collapse: collapse;
         margin: 20px auto;
+        background-color: antiquewhite;
     }
     table th{
         background-color:gold;
     }
+
+thead.judul{
+    background-color: #1a1a1a;
+    color: #ffd700;
+}
+
+tbody tr{
+    background-color: #fff8e7;
+}
+
+tbody tr:hover{
+    background-color: #ffe08a;
+}

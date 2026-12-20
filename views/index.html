@@ -4,24 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
-    <input type="search" id="search" placeholder="Cari Berdasarkan Hari Dan Pelajaran">
+    <body>
+    <h1>Agenda Kelas</h1>
+    <div class="filter-container">
+    <label for="filter-kKtegori">Pilih kategori :</label>
     
-    <select id="filter-hari">
-        <option value="semua">Semua Hari</option>
-        
-    </select>
-    
+    <search>
+        <input type="search" name="search" id="search" placeholder="Cari pelajaran">
+    </search>
     <select id="filter-kategori">
-        <option value="semua">Semua Pelajaran</option>
+        <option value="semua">semuaPembelajaran</option>
     </select>
-    
-    
-    
-    <div class="table">
+
+    <span> 
+        <select id="filter-hari">
+            <option value="semua">semuaHari</option>
+        </select>
+    </span>
+    </div>
+    <div>
         <table border="1">
-            <thead>
+            <thead class="judul">
                 <tr>
                     <td>Hari</td>
                     <td>Pelajaran</td>
@@ -31,76 +36,7 @@
             <tbody id="agenda"></tbody>
         </table>
     </div>
-
     <script src="../javascript/data.js"></script>
     <script src="../javascript/main.js"></script>
-    <link rel="stylesheet" href="../css/style.css">
-</head>
-
-<body>
-    <h1>Agenda Kelas</h1>
-    <div class="filter-container">
-    <label for="filter-Kategori">Pilih kategori :</label>
-    
-    <search>
-        <form action="" method="get">
-            <input type="search" name="search" id="search" placeholder="Cari pelajaran">
-            <button id="search-button">Cari</button>
-        </form>
-     
-    </search>
-    <select id="filter-Kategori">
-        <option value="">pembelajaran</option>
-        <option value="praktik">Praktik</option>
-        <option value="teori">teori</option>
-    </select>
-
-    <span> 
-        <select id="filter-hari">
-            <option value="">hari</option>
-            <option value="senin">Senin</option>
-            <option value="selasa">Selasa</option>
-            <option value="rabu">Rabu</option>
-            <option value="kamis">Kamis</option>
-            <option value="jumat">Jumat</option>
-        </select>
-    </span>
-    </div>
-    <table border="1" cellpadding="10" cellspacing="0">
-        <ul id="agenda">
-            <tr class="item" data-kategori="praktik">
-                <th>hari</th>
-                <th>pelajaran</th>
-                <th>jam</th>
-            </tr>
-            <tr class="item" data-kategori="teori">
-                <td>senin</td>
-                <td>teori git</td>
-                <td>08:00-10:00</td>
-            </tr>
-                
-            <tr class="item" data-kategori="teori">
-                <td>selasa</td>
-                <td>teori git</td>
-                <td>08:00-10:00</td>
-            </tr>
-            <tr class="item" data-kategori="praktik">
-                <td>rabu</td>
-                <td>praktik git</td>
-                <td>08:00-10:00</td>
-            </tr>
-            <tr class="item" data-kategori="teori">
-                <td>kamis</td>
-                <td>teori java</td>
-                <td>08:00-10:00</td>
-            </tr>
-            <tr class="item" data-kategori="praktik">
-                <td>jumat</td>
-                <td>praktik java</td>
-                <td>08:00-10:00</td>
-            </tr>
-        </ul>
-    </table>
-    <script src="../javascript/style.js"></script>
 </body>
 </html>
